@@ -1,0 +1,35 @@
+@layer base {
+    body {
+        font-family: 'Montserrat', sans-serif;
+        @apply bg-background-dark text-slate-200;
+        scroll-behavior: smooth;
+    }
+}
+.serif-font { font-family: 'Playfair Display', serif; }
+.gold-gradient {
+    background: linear-gradient(135deg, #D4AF37 0%, #8c732a 100%);
+}
+.text-shadow-luxury {
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+}
+.grayscale-map {
+    filter: grayscale(100%) invert(90%) contrast(100%);
+}
+.menu-dots {
+    flex-grow: 1;
+    border-bottom: 1px dotted rgba(212, 175, 55, 0.3);
+    margin: 0 15px;
+    margin-bottom: 6px;
+}
+.video-overlay {
+    background: linear-gradient(to right, #0a0a0a 0%, rgba(10,10,10,0.7) 50%, transparent 100%);
+}
+
+#mapa {
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.menu-dots { flex-grow: 1; border-bottom: 1px dotted rgba(212, 175, 55, 0.3); margin: 0 15px; position: relative; top: -5px; }
+@media (max-width: 768px) { .menu-dots { display: none; } }

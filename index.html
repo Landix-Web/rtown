@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>R Town Barber | Barbería de Lujo y Grooming Masculino</title>
+    <link rel="shortcut icon" href="src/img/icon.ico" type="image/x-icon">
+    <meta name="description" content="Experiencia premium de barbería clásica y moderna. Especialistas en corte de cabello para hombre, afeitado a navaja y diseño de barba.">
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <script src="src/js/tailwind.js"></script>
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body class="selection:bg-primary selection:text-black overflow-x-hidden">
+
+<nav class="fixed top-0 w-full z-50 border-b border-primary/10 bg-background-dark/95 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="flex items-center justify-between h-20 md:h-24">
+            <div class="flex-shrink-0 flex items-center gap-2">
+                <span class="text-primary text-2xl md:text-3xl serif-font font-bold tracking-tighter">R TOWN</span>
+                <span class=" xs:block text-white/40 text-[10px] tracking-[0.3em] uppercase mt-2 font-display">Master Barbers</span>
+            </div>
+            <div class="hidden lg:flex items-center space-x-12 text-[11px] uppercase tracking-[0.2em] font-display font-semibold">
+                <a class="text-primary hover:text-white transition-colors" href="#inicio">Inicio</a>
+                <a class="text-white/70 hover:text-primary transition-colors" href="#servicios">Servicios</a>
+                <a class="text-white/70 hover:text-primary transition-colors" href="#lookbook">Estilos</a>
+                <a class="text-white/70 hover:text-primary transition-colors" href="#about">Nosotros</a>
+                <a class="text-white/70 hover:text-primary transition-colors" href="#contacto">Contacto</a>
+            </div>
+            <div class="flex items-center gap-4 md:gap-6">
+                <a aria-label="Instagram" class="text-primary hover:scale-110 transition-transform duration-300 flex items-center justify-center border border-primary/30 rounded-full p-2" href="https://www.instagram.com/rtown_barber/">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+                    </svg>
+                </a>
+                <a class="bg-primary hover:bg-white text-background-dark px-4 md:px-8 py-3 rounded text-[10px] md:text-[11px] uppercase font-bold tracking-[0.15em] transition-all duration-300" href="https://wa.me/526611337076">
+                    Agendar Cita
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<section class="relative h-screen flex items-center justify-center overflow-hidden" id="inicio">
+    <div class="absolute inset-0">
+        <video id="video-hero" autoplay="" class="w-full h-full object-cover grayscale opacity-60" loop="true" muted="true" playsinline="">
+            <source src="src/video/hero.mp4" type="video/mp4"/>
+        </video>
+        <div class="absolute inset-0 video-overlay"></div>
+        <div class="absolute inset-0 bg-black/40"></div>
+    </div>
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 w-full">
+        <div class="max-w-3xl" data-aos="fade-up" data-aos-duration="1000">
+            <span class="text-primary uppercase tracking-[0.4em] text-xs font-semibold mb-6 block">Premium Grooming Studio</span>
+            <h1 class="text-5xl md:text-8xl text-white serif-font font-bold mb-8 leading-[1.1] text-shadow-luxury">
+                Donde la <span class="italic text-primary">maestría</span><br/>es la <span class="font-light">norma</span>.
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 font-body mb-12 leading-relaxed max-w-xl font-light">
+                Elevamos el estándar del cuidado masculino con técnicas de corte de precisión y afeitado clásico en un entorno de exclusividad absoluta.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6">
+                <a class="bg-primary border border-primary text-black px-12 py-5 rounded text-xs font-bold uppercase tracking-[0.2em] hover:bg-transparent hover:text-primary transition-all duration-500 text-center" href="https://wa.me/526611337076">
+                    Agendar cita
+                </a>
+                <a class="border border-white/30 text-white px-12 py-5 rounded text-xs font-bold uppercase tracking-[0.2em] hover:bg-white/10 transition-all duration-500 text-center" href="#lookbook">
+                    Ver Portafolio
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-32 bg-background-dark border-y border-white/5" id="servicios">
+    <div class="max-w-4xl mx-auto px-6 lg:px-12">
+        <div class="text-center mb-24" data-aos="fade-up">
+            <h2 class="text-primary serif-font italic text-2xl mb-4 tracking-wider">Servicios de Autor</h2>
+            <h3 class="text-white text-3xl md:text-5xl font-display font-light uppercase tracking-[0.2em]">Cuidado Masculino</h3>
+            <div class="w-24 h-[1px] bg-primary mx-auto mt-8"></div>
+        </div>
+        <div class="space-y-16">
+            <div class="group flex flex-col md:flex-row items-baseline" data-aos="fade-up" data-aos-delay="100">
+                <div class="flex-shrink-0 w-full md:w-auto">
+                    <h4 class="text-white serif-font text-2xl group-hover:text-primary transition-colors duration-300">Corte Signature</h4>
+                    <p class="text-slate-500 font-body text-sm mt-2 max-w-md font-light italic">Asesoría de imagen, lavado con productos orgánicos, corte a medida y styling de alta gama.</p>
+                </div>
+                <div class="hidden md:block menu-dots"></div>
+                <div class="mt-4 md:mt-0 flex items-center justify-between md:justify-end gap-4">
+                    <span class="text-primary font-display font-semibold text-2xl tracking-tighter">$45</span>
+                    <span class="text-red-600 text-[10px] uppercase tracking-widest border border-red-600 px-2 py-1">45 Min</span>
+                </div>
+            </div>
+            <div class="group flex flex-col md:flex-row items-baseline" data-aos="fade-up" data-aos-delay="200">
+                <div class="flex-shrink-0 w-full md:w-auto">
+                    <h4 class="text-white serif-font text-2xl group-hover:text-primary transition-colors duration-300">Afeitado Clásico</h4>
+                    <p class="text-slate-500 font-body text-sm mt-2 max-w-md font-light italic">Protocolo de 3 toallas calientes, espuma artesanal y afeitado tradicional a navaja profesional.</p>
+                </div>
+                <div class="hidden md:block menu-dots"></div>
+                <div class="mt-4 md:mt-0 flex items-center justify-between md:justify-end gap-4">
+                    <span class="text-primary font-display font-semibold text-2xl tracking-tighter">$35</span>
+                    <span class="text-red-600 text-[10px] uppercase tracking-widest border border-red-600 px-2 py-1">30 Min</span>
+                </div>
+            </div>
+            <div class="group flex flex-col md:flex-row items-baseline" data-aos="fade-up" data-aos-delay="300">
+                <div class="flex-shrink-0 w-full md:w-auto">
+                    <h4 class="text-white serif-font text-2xl group-hover:text-primary transition-colors duration-300">Perfilado de Barba Premium</h4>
+                    <p class="text-slate-500 font-body text-sm mt-2 max-w-md font-light italic">Diseño estructural, hidratación profunda con aceites esenciales y tratamiento de vapor.</p>
+                </div>
+                <div class="hidden md:block menu-dots"></div>
+                <div class="mt-4 md:mt-0 flex items-center justify-between md:justify-end gap-4">
+                    <span class="text-primary font-display font-semibold text-2xl tracking-tighter">$30</span>
+                    <span class="text-red-600 text-[10px] uppercase tracking-widest border border-red-600 px-2 py-1">25 Min</span>
+                </div>
+            </div>
+        </div>
+        <div class="mt-24 text-center" data-aos="fade-up">
+            <p class="text-white/40 font-body text-xs uppercase tracking-[0.3em] italic mb-8">Todos nuestros servicios incluyen una selección de bebidas premium</p>
+            <a class="inline-block border border-primary text-primary px-10 py-4 hover:bg-primary hover:text-black transition-all duration-300 uppercase text-xs font-bold tracking-widest" href="https://wa.me/526611337076">Reservar Cita Profesional</a>
+        </div>
+    </div>
+</section>
+
+<section class="py-24 bg-background-dark" id="lookbook">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col items-center">
+        <div class="flex flex-col md:flex-row items-end justify-between w-full mb-12 gap-6" data-aos="fade-up">
+            <div class="max-w-xl">
+                <h2 class="text-primary font-display uppercase tracking-widest text-sm mb-4">Portafolio</h2>
+                <h3 class="text-white serif-font text-4xl md:text-5xl font-bold">Nuestro Estilo</h3>
+            </div>
+            <p class="text-slate-400 max-w-sm md:text-right font-body text-sm leading-relaxed">
+                Capturamos la esencia del caballero contemporáneo en cada detalle. Una muestra de nuestra maestría y dedicación.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 w-full h-auto md:h-[800px]">
+            <div class="md:col-span-2 md:row-span-2 relative overflow-hidden group" data-aos="zoom-in">
+                <img alt="Lookbook 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" src="src/img/4.jpg"/>
+            </div>
+            <div class="relative overflow-hidden group h-64 md:h-full" data-aos="zoom-in" data-aos-delay="100">
+                <img alt="Lookbook 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" src="src/img/3.jpg"/>
+            </div>
+            <div class="relative overflow-hidden group h-64 md:h-full" data-aos="zoom-in" data-aos-delay="200">
+                <img alt="Lookbook 3" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" src="src/img/2.jpg"/>
+            </div>
+            <div class="md:col-span-2 relative overflow-hidden group h-64 md:h-full" data-aos="zoom-in" data-aos-delay="300">
+                <img alt="Lookbook 4" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" src="src/img/1.jpg"/>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-32 bg-neutral-dark" id="about">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="flex flex-col lg:flex-row items-center gap-12 md:gap-24">
+            <div class="w-full lg:w-1/2 relative" data-aos="fade-right">
+                <div class="absolute -top-10 -left-10 w-20 md:w-40 h-20 md:h-40 border-t border-l border-primary/40"></div>
+                <div class="absolute -bottom-10 -right-10 w-20 md:w-40 h-20 md:h-40 border-b border-r border-primary/40"></div>
+                <img alt="Master Barber en trabajo" class="relative z-10 w-full aspect-[4/5] object-cover grayscale hover:grayscale-0 transition-all duration-700 shadow-[20px_20px_0px_0px_rgba(212,175,55,0.1)]" src="src/img/about.jpg"/>
+            </div>
+            <div class="w-full lg:w-1/2" data-aos="fade-left">
+                <h2 class="text-primary font-display uppercase tracking-[0.3em] text-[10px] mb-6 font-bold">Legado y Excelencia</h2>
+                <h3 class="text-white serif-font text-4xl md:text-6xl mb-10 leading-tight">Expertos en <br/><span class="italic text-primary">Barbería de Alta Gama</span></h3>
+                <p class="text-slate-400 font-body text-lg mb-8 leading-relaxed font-light">
+                    En R Town Barber, el grooming masculino es una experiencia de renovación. Hemos creado un refugio de estilo donde la técnica artesanal se encuentra con la estética moderna para resaltar tu mejor versión.
+                </p>
+                <p class="text-slate-400 font-body text-lg mb-12 leading-relaxed font-light">
+                    Nuestros expertos barberos dominan desde el desvanecido perfecto (fade) hasta el corte clásico a tijera, utilizando solo productos de nicho y herramientas de precisión.
+                </p>
+                <div class="flex items-center gap-6">
+                    <div class="w-16 h-[1px] bg-primary"></div>
+                    <span class="text-white serif-font text-2xl italic font-light">Ricardo Town, <span class="text-primary/70">Director Creativo</span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="relative py-40 overflow-hidden" id="reserva">
+    <div class="absolute inset-0 bg-primary">
+        <div class="absolute inset-0 opacity-20 bg-cover bg-center mix-blend-multiply" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA50lZKBscXTnS8XKWyhytZ3DIPZT-bHpOOuTWUW6jSpju4meDR5OrXmqnAFhznmcQoeh0e_z_L-IEMgFEZJRD9fTc09iFOYVFSfsu0VyrAf7GAToHVal99uOmm45fr1tmIvGpobwBubwjW3Z3MakCcnnZBVUEAdyDptOxg-U0FLhEtt8ztysKWgz5NUslLTP5t0tMsKb9cLYMQP7xkeIRaob1uwxdcmZpVlxDVFYSKpeYRlHqOalNy7g1_QKs5KxhO56ea6aSpFPQq');"></div>
+    </div>
+    <div class="relative z-10 max-w-3xl mx-auto px-6 text-center" data-aos="zoom-in">
+        <h2 class="text-black font-display uppercase tracking-[0.5em] text-[10px] mb-8 font-black">Agenda tu lugar</h2>
+        <p class="text-black serif-font text-4xl md:text-6xl font-bold mb-16 leading-tight">Reserva una experiencia impecable</p>
+        <form class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+            <input class="bg-white/10 border-black/10 text-black placeholder-black/60 p-5 rounded-none focus:ring-black focus:border-black border-b-2 bg-transparent" placeholder="Nombre y Apellido" type="text"/>
+            <input class="bg-white/10 border-black/10 text-black placeholder-black/60 p-5 rounded-none focus:ring-black focus:border-black border-b-2 bg-transparent" placeholder="Teléfono de contacto" type="tel"/>
+            <select class="md:col-span-2 bg-transparent border-black/10 text-black p-5 rounded-none focus:ring-black focus:border-black border-b-2">
+                <option class="bg-primary">Corte Signature</option>
+                <option class="bg-primary">Afeitado Clásico</option>
+                <option class="bg-primary">Perfilado de Barba Premium</option>
+                <option class="bg-primary">Terapia Capilar</option>
+            </select>
+            <button class="md:col-span-2 bg-black text-primary px-10 py-6 font-bold uppercase tracking-[0.3em] hover:bg-neutral-900 transition-all duration-300 text-sm mt-4" type="submit">
+                Confirmar Cita
+            </button>
+        </form>
+    </div>
+</section>
+
+<footer class="bg-background-dark py-32 border-t border-white/5" id="contacto">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-20 mb-24">
+            <div class="lg:col-span-4 space-y-12" data-aos="fade-up">
+                <div>
+                    <h4 class="text-primary uppercase tracking-[0.3em] text-[10px] font-bold mb-8">Ubicación</h4>
+                    <p class="text-slate-300 font-body leading-loose text-lg font-light">
+                        Playas de Rosarito, B.C.<br/>
+                        Blvd. Benito Juárez<br/>
+                        #890 Local #21
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-primary uppercase tracking-[0.3em] text-[10px] font-bold mb-8">Horarios de Atención</h4>
+                    <p class="text-slate-300 font-body leading-loose font-light">
+                        Lun - Vie: 09:00 — 20:00<br/>
+                        Sábados: 10:00 — 18:00<br/>
+                        Domingos: <span class="italic text-primary/50">Cerrado</span>
+                    </p>
+                </div>
+            </div>
+            <div class="lg:col-span-8 overflow-hidden border border-white/10 h-72 md:h-96 relative group" data-aos="fade-up" data-aos-delay="200">
+                <iframe id="mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3370.9667604783403!2d-117.05564720000001!3d32.3396019!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80d931a5dd0ca0bf%3A0x9786d9ab7ae0c8a8!2sR%20TOWN%20SPA%26BARBER%20SHOP!5e0!3m2!1ses!2smx!4v1771140025606!5m2!1ses!2smx" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+        <div class="pt-16 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-10">
+            <div class="flex flex-col items-start gap-4">
+                <div class="flex items-center gap-3">
+                    <span class="text-primary text-2xl serif-font font-bold tracking-tighter">R TOWN</span>
+                    <span class="text-white/20 text-[9px] tracking-[0.4em] uppercase font-bold">© 2026 Luxury Grooming Studio</span>
+                </div>
+                <span class="text-white/20 text-[10px] uppercase tracking-[0.2em] font-display">Diseñado por <a href="https://landixstudio.com">LANDIX STUDIO</a></span>
+            </div>
+            <div class="flex items-center gap-12 text-[10px] uppercase tracking-[0.3em] font-semibold text-white/30">
+                <a class="hover:text-primary transition-colors" href="#">Términos</a>
+                <a class="hover:text-primary transition-colors" href="#">Privacidad</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true,
+    offset: 100
+  });
+</script>
+<script src="src/js/script.js"></script>
+</body>
+</html>
